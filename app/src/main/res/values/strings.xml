@@ -1,3 +1,7 @@
 <resources>
+<<<<<<< HEAD
     <string name="app_name">QuizApp2</string>
+=======
+    <string name="app_name">Event management</string>
+>>>>>>> 5dd9a00 (first commit)
 </resources>

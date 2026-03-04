@@ -22,6 +22,9 @@ dependencyResolutionManagement {
     }
 }
 
+<<<<<<< HEAD
 rootProject.name = "QuizApp2"
+=======
+rootProject.name = "Event management"
+>>>>>>> 5dd9a00 (first commit)
 include(":app")
- 

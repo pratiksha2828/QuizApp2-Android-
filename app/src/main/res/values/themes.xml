@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
+<<<<<<< HEAD
     <style name="Theme.QuizApp2" parent="android:Theme.Material.Light.NoActionBar" />
+=======
+    <style name="Theme.EventManagement" parent="android:Theme.Material.Light.NoActionBar" />
+>>>>>>> 5dd9a00 (first commit)
 </resources>

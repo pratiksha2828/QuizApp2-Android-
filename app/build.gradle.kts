@@ -4,7 +4,11 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.quizapp2"
+=======
+    namespace = "com.example.eventmanagement"
+>>>>>>> 5dd9a00 (first commit)
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -12,7 +16,11 @@ android {
     }
 
     defaultConfig {
+<<<<<<< HEAD
         applicationId = "com.example.quizapp2"
+=======
+        applicationId = "com.example.eventmanagement"
+>>>>>>> 5dd9a00 (first commit)
         minSdk = 24
         targetSdk = 36
         versionCode = 1
